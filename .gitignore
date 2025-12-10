@@ -1,0 +1,15 @@
+# Ignore the virtual environment
+smart_fridge_env/
+venv/
+
+# Ignore the huge dataset images
+dataset/
+
+# Ignore compiled python files
+__pycache__/
+*.pyc
+
+# Ignore the trained model (it can be large, but optional to ignore)
+# We usually keep the model if it's <100MB, but ignore if bigger.
+# For now, let's keep the model so you have it safely.
+# *.h5
