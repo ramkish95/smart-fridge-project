@@ -3,7 +3,7 @@ smart_fridge_env/
 venv/
 
 # Ignore the huge dataset images
-dataset/
+datasets/
 
 # Ignore compiled python files
 __pycache__/

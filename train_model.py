@@ -7,7 +7,7 @@ import os
 # MobileNetV2 expects images of size 224x224
 IMG_SIZE = (224, 224)
 BATCH_SIZE = 32
-DATA_DIR = 'dataset'  # The folder we just organized
+DATA_DIR = 'datasets'  # The folder we just organized
 
 # --- 2. LOAD DATA ---
 print("Loading data...")
@@ -74,7 +74,7 @@ model.summary()
 
 # --- 5. TRAIN THE MODEL ---
 print("Starting training...")
-EPOCHS = 5 # Number of times to go through the dataset. You can increase this.
+EPOCHS = 20 # Number of times to go through the dataset. You can increase this.
 history = model.fit(
     train_ds,
     validation_data=val_ds,
@@ -83,8 +83,8 @@ history = model.fit(
 
 # --- 6. SAVE THE MODEL ---
 # We save the trained model so we can load it later without retraining
-model.save('freshness_model.h5')
-print("Model saved as freshness_model.h5")
+model.save('freshness_model.keras') # <--- Changed extension
+print("Model saved as freshness_model.keras")
 
 # Save class names to a file so we know what 0, 1, 2 map to later
 with open('class_names.txt', 'w') as f:

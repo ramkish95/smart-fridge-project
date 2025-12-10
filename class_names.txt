@@ -1,0 +1,4 @@
+Fresh_Apple
+Fresh_Banana
+Rotten_Apple
+Rotten_Banana
